@@ -1,0 +1,32 @@
+.navbar{
+    background: linear-gradient(90deg,#5039f7,#9712fb)
+}
+.bg-main{
+    background-color: #9712fb !important;
+}
+.text-secondary-subtle{
+    color: #dddddd;
+}
+body{
+    background-color: #f4f7fa !important;
+}
+.fs-8{
+    font-size: 12px;
+}
+.content-grid{
+    margin-top: 100px;
+}
+.shadow-sm{
+    height:500px;
+}
+.mt-6{
+    margin-top: 57px;
+}
+
+.view-box{
+    height: 220px;
+}
+
+.col-md-4 .bg-white{
+    overflow: scroll;
+}
